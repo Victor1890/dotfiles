@@ -1,7 +1,7 @@
 {
   "editor.fontFamily": "'Fira Code', monospace",
   "editor.fontLigatures": true,
-  "editor.fontSize": 16,
+  "editor.fontSize": 15,
   "terminal.integrated.defaultProfile.windows": "Windows PowerShell",
   "terminal.integrated.fontWeight": "bold",
   "terminal.integrated.fontSize": 14,
@@ -497,7 +497,7 @@
       "approveResponse": false,
     },
   },
-  "workbench.colorTheme": "Matte Black",
+  "workbench.colorTheme": "Tokyo Night",
   "githubLocalActions.dockerDesktopPath": "/Applications/Docker.app",
   "chat.tips.enabled": false,
   "window.customTitleBarVisibility": "auto",
@@ -542,4 +542,7 @@
   "biome.suggestInstallingGlobally": false,
   "workbench.browser.openLocalhostLinks": false,
   "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "editor.lineHeight": 0,
+  "claudeCode.preferredLocation": "panel"
 }
