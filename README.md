@@ -29,6 +29,7 @@ dotfiles/
 ├── git/            # .gitconfig + .config/git/ignore
 ├── nvim/           # .config/nvim/ (LazyVim distribution)
 ├── lazygit/        # .config/lazygit/config.yml (terminal UI for git)
+├── zed/            # .config/zed/settings.json (Zed editor)
 ├── shell/          # .profile
 ├── claude/         # .claude/ (Claude Code settings, agents, global CLAUDE.md; shared across profiles)
 ├── opencode/       # .config/opencode/ (opencode v2: model, agents, permissions, plugins, global AGENTS.md)
