@@ -66,6 +66,10 @@
   "linked_edits": true,
   "show_edit_predictions": true,
   "base_keymap": "VSCode",
-  "theme": "Omazed",
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark"
+  },
   "buffer_font_family": "Fira Code"
 }
