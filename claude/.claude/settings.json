@@ -60,7 +60,8 @@
       "Bash(npm run test:*)",
       "Bash(stow --version)",
       "Bash(shfmt -d:*)"
-    ]
+    ],
+    "defaultMode": "auto"
   },
   "model": "sonnet",
   "skillOverrides": {
@@ -81,7 +82,11 @@
     "transitions-polish": "off",
     "transitions-ui-generation": "off",
     "scaffold-exercises": "off",
-    "migrate-to-shoehorn": "off"
+    "migrate-to-shoehorn": "off",
+    "ai-project-init": "off",
+    "find-skills": "true",
+    "session-retro": "off",
+    "security-audit": "off"
   },
   "hooks": {
     "SessionStart": [
@@ -169,9 +174,9 @@
     "command": "bash \"$HOME/.claude/hooks/statusline.sh\""
   },
   "enabledPlugins": {
-    "am-context-bar@claude-am-mods": false,
-    "image-preview@better-claude": false,
-    "quick-peek@better-claude": false
+    "am-context-bar@claude-am-mods": true,
+    "image-preview@better-claude": true,
+    "quick-peek@better-claude": true
   },
   "extraKnownMarketplaces": {
     "claude-am-mods": {
