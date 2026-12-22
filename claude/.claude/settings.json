@@ -169,12 +169,9 @@
     "command": "bash \"$HOME/.claude/hooks/statusline.sh\""
   },
   "enabledPlugins": {
-    "mattpocock-skills@claude-plugins-official": true,
-    "caveman@caveman": true,
     "am-context-bar@claude-am-mods": false,
     "image-preview@better-claude": false,
-    "quick-peek@better-claude": false,
-    "rust-analyzer-lsp@claude-plugins-official": false
+    "quick-peek@better-claude": false
   },
   "extraKnownMarketplaces": {
     "claude-am-mods": {
