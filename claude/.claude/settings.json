@@ -84,7 +84,7 @@
     "scaffold-exercises": "off",
     "migrate-to-shoehorn": "off",
     "ai-project-init": "off",
-    "find-skills": "true",
+    "find-skills": "on",
     "session-retro": "off",
     "security-audit": "off"
   },
