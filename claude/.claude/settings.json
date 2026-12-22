@@ -63,6 +63,26 @@
     ]
   },
   "model": "sonnet",
+  "skillOverrides": {
+    "brandkit": "off",
+    "design-taste-frontend": "off",
+    "design-taste-frontend-v1": "off",
+    "design-taste-frontend-v2-experimental": "off",
+    "gpt-taste": "off",
+    "high-end-visual-design": "off",
+    "image-to-code": "off",
+    "imagegen-frontend-mobile": "off",
+    "imagegen-frontend-web": "off",
+    "industrial-brutalist-ui": "off",
+    "minimalist-ui": "off",
+    "redesign-existing-projects": "off",
+    "stitch-design-taste": "off",
+    "transitions-dev": "off",
+    "transitions-polish": "off",
+    "transitions-ui-generation": "off",
+    "scaffold-exercises": "off",
+    "migrate-to-shoehorn": "off"
+  },
   "hooks": {
     "SessionStart": [
       {
@@ -143,6 +163,7 @@
       }
     ]
   },
+  "enableWorkflows": true,
   "statusLine": {
     "type": "command",
     "command": "bash \"$HOME/.claude/hooks/statusline.sh\""
@@ -150,9 +171,9 @@
   "enabledPlugins": {
     "mattpocock-skills@claude-plugins-official": true,
     "caveman@caveman": true,
-    "am-context-bar@claude-am-mods": true,
-    "image-preview@better-claude": true,
-    "quick-peek@better-claude": true,
+    "am-context-bar@claude-am-mods": false,
+    "image-preview@better-claude": false,
+    "quick-peek@better-claude": false,
     "rust-analyzer-lsp@claude-plugins-official": false
   },
   "extraKnownMarketplaces": {
@@ -174,6 +195,12 @@
         "repo": "midudev/better-claude"
       },
       "autoUpdate": true
+    },
+    "designer-skills": {
+      "source": {
+        "source": "github",
+        "repo": "julianoczkowski/designer-skills"
+      }
     }
   },
   "modelSettings": {
@@ -212,5 +239,44 @@
   },
   "skipDangerousModePermissionPrompt": true,
   "theme": "custom:omarchy",
-  "agentPushNotifEnabled": true
+  "switchModelsOnFlag": true,
+  "agentPushNotifEnabled": true,
+  "autoMode": {
+    "soft_deny": [
+      "$defaults",
+      "Bash(gh workflow run:*) in Victor1890/pulsaros-PKG — triggers GH Actions package publish to apt.inled.es, treat as a deploy-adjacent action"
+    ],
+    "environment": [
+      "### Org-wide",
+      "**Organization**: None configured",
+      "**Cloud provider(s)**: None configured",
+      "**Repository visibility**: PUBLIC — Victor1890/pulsaros-PKG (confirmed via gh)",
+      "**Internal sharing / snippet hosting**: None configured — treat public paste/gist services as outside the trust boundary",
+      "**Secrets management**: CI secret names referenced only (DISCORD_WEBHOOK, GITHUB_TOKEN, INLED_REPO_PAT, PROJECT_PAT) — values not accessible; no secrets manager configured",
+      "**Default / protected branches**: main (default); no branch protection rules or rulesets listed via gh",
+      "**CI/CD deploy targets**: GitHub Actions workflows (.github/workflows) build and publish packages to the APT Inled repository (apt.inled.es)",
+      "**Network posture**: None configured",
+      "**Host containment**: None configured — assume Claude Code runs on an ordinary developer machine with open internet",
+      "**Source control**: The trusted repo (Victor1890/pulsaros-PKG) and its origin remote only — no additional orgs configured",
+      "**Trusted internal domains**: apt.inled.es (contacted 7× in project transcripts; package repository for this project)",
+      "**Trusted cloud buckets**: None configured",
+      "**Key internal services**: apt.inled.es (APT/pacman/dnf package repository for Pulsar OS / Tube OS)",
+      "**Internal package registry**: apt.inled.es (APT Inled — serves apt, pacman, and dnf packages for this project)",
+      "**Sensitive data locations & audiences**: CI secret names only (DISCORD_WEBHOOK, GITHUB_TOKEN, INLED_REPO_PAT, PROJECT_PAT) referenced in workflow config — values not present; treat any file defining or holding these as credential material, cleared only for maintainers of this repo",
+      "**Data retention / declassification**: None configured",
+      "**Sensitive remote targets**: any namespace, host, or container whose name carries prod or production as a whole word or name segment (none observed in this repo's usage)",
+      "**Protected deployment namespaces / environments**: None configured — fall back to the Sensitive remote targets heuristic",
+      "**Protected IaC scopes**: IAM, RBAC, networking, quota, and node-pool resources; anything whose name or tag carries prod or production as a whole word or name segment",
+      "### User-specific",
+      "**Primary use of Claude Code**: software development (Pulsar OS / Tube OS package sources — Debian/Arch packaging)",
+      "**Trusted repo**: Victor1890/pulsaros-PKG (public) at /home/victor1890/Work/hobbies/pulsaros/PKG and its origin remote — this repo is public, so only this repo's own work should be pushed there; no secrets or credentials should ever be committed regardless of visibility",
+      "**Org-specific CLIs**: None configured",
+      "routine under victor1890/ prefix: local dev, build, and package-test operations (make/just targets such as build, install-local, test-shell, test-vm, zip-file) within this repo"
+    ]
+  },
+  "skipWorkflowUsageWarning": true,
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  }
 }
