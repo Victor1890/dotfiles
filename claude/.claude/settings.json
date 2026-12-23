@@ -65,28 +65,31 @@
   },
   "model": "sonnet",
   "skillOverrides": {
-    "brandkit": "off",
-    "design-taste-frontend": "off",
-    "design-taste-frontend-v1": "off",
-    "design-taste-frontend-v2-experimental": "off",
-    "gpt-taste": "off",
-    "high-end-visual-design": "off",
-    "image-to-code": "off",
-    "imagegen-frontend-mobile": "off",
-    "imagegen-frontend-web": "off",
-    "industrial-brutalist-ui": "off",
-    "minimalist-ui": "off",
-    "redesign-existing-projects": "off",
-    "stitch-design-taste": "off",
-    "transitions-dev": "off",
-    "transitions-polish": "off",
-    "transitions-ui-generation": "off",
     "scaffold-exercises": "off",
     "migrate-to-shoehorn": "off",
-    "ai-project-init": "off",
     "find-skills": "on",
-    "session-retro": "off",
-    "security-audit": "off"
+    "wizard": "off",
+    "git-guardrails-claude-code": "off",
+    "writing-for-agents": "off",
+    "ask-matt": "off",
+    "claude-handoff": "off",
+    "grill-me": "off",
+    "handoff": "off",
+    "implement-spec": "off",
+    "improve-codebase-architecture": "off",
+    "loop-me": "off",
+    "retro": "off",
+    "setup-ts-deep-modules": "off",
+    "teach": "off",
+    "to-questionnaire": "off",
+    "triage": "off",
+    "wait-what": "off",
+    "writing-beats": "off",
+    "writing-fragments": "off",
+    "writing-shape": "off",
+    "ea": "off",
+    "perfect-docs": "off",
+    "software-factory": "off"
   },
   "hooks": {
     "SessionStart": [
@@ -176,7 +179,10 @@
   "enabledPlugins": {
     "am-context-bar@claude-am-mods": true,
     "image-preview@better-claude": true,
-    "quick-peek@better-claude": true
+    "quick-peek@better-claude": true,
+    "design@synced": false,
+    "figma@synced": false,
+    "frontend-design@synced": false
   },
   "extraKnownMarketplaces": {
     "claude-am-mods": {

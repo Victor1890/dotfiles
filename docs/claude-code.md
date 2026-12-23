@@ -195,7 +195,6 @@ Skills (`claude/.claude/skills/`, all inline):
 | `doc-write` | medium |
 | `ai-project-init` | medium |
 | `session-retro` | high |
-| `horde` | medium |
 
 Rules:
 - An inline skill's `effort:` replaces the session's for that turn only.
@@ -234,7 +233,6 @@ coexist. Unprefixed on purpose: a project skill of the same name shadows the glo
 | `doc-write` | House style for persistent markdown: rules first, one idea per line, no filler |
 | `git-commit` | Commit using the convention inferred from `git log`, not an imposed one |
 | `create-pr` | Open a PR with title, template, labels and base inferred from recent merged PRs; draft approved before creating. Its `pr-template.md` is only a fallback: the repo's template wins |
-| `horde` | Implement a ticket end to end with a builder agent (solo). Frozen checks + a fresh reviewer gate each round. Ticket source defaults to GitHub Issues or `.scratch/*/issues/*.md`; a project can override it with `docs/agents/issue-tracker.md` |
 
 ### Workflow and agents
 
@@ -297,8 +295,7 @@ in `claude/.claude/skills/` and linked by stow. They sit side by side; `npx skil
 symlinked directories alone unless a repo ships a skill with the same name.
 
 Token note: every installed skill puts its `name` + `description` in the system prompt of
-**every** request (the body loads on demand, so size on disk is irrelevant). Currently 53 skills
-= ~4,020 tokens per request, up from 27 skills = ~2,860 after adding `mattpocock/skills`.
+**every** request (the body loads on demand, so size on disk is irrelevant).
 `marketingskills` was 47 skills (~8,000 tokens) and is commented out of the manifest — its
 directories sit in `~/.claude/skills-disabled/`.
 
@@ -308,10 +305,7 @@ directories sit in `~/.claude/skills-disabled/`.
 tracker, triage labels, `docs/agents/`); `code-review` and `triage` need it.
 Re-enable a single one with `mv ~/.claude/skills-disabled/<skill> ~/.claude/skills/`.
 
-`ponytail` comes from the manifest. `caveman` is the opposite: it is declared as a plugin
-(`caveman@caveman` in `enabledPlugins` + `extraKnownMarketplaces` in `settings.json`) because
-the plugin brings the mode hooks and statusline badge. Don't also add `JuliusBrussee/caveman` to
-`packages/claude-skills.txt`, or its skills are listed twice.
+`ponytail` comes from the manifest.
 
 To re-measure after adding or removing skills:
 
