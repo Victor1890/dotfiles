@@ -64,33 +64,6 @@
     "defaultMode": "auto"
   },
   "model": "sonnet",
-  "skillOverrides": {
-    "scaffold-exercises": "off",
-    "migrate-to-shoehorn": "off",
-    "find-skills": "on",
-    "wizard": "off",
-    "git-guardrails-claude-code": "off",
-    "writing-for-agents": "off",
-    "ask-matt": "off",
-    "claude-handoff": "off",
-    "grill-me": "off",
-    "handoff": "off",
-    "implement-spec": "off",
-    "improve-codebase-architecture": "off",
-    "loop-me": "off",
-    "retro": "off",
-    "setup-ts-deep-modules": "off",
-    "teach": "off",
-    "to-questionnaire": "off",
-    "triage": "off",
-    "wait-what": "off",
-    "writing-beats": "off",
-    "writing-fragments": "off",
-    "writing-shape": "off",
-    "ea": "off",
-    "perfect-docs": "off",
-    "software-factory": "off"
-  },
   "hooks": {
     "SessionStart": [
       {
