@@ -161,7 +161,8 @@
     "quick-peek@better-claude": true,
     "design@synced": false,
     "figma@synced": false,
-    "frontend-design@synced": false
+    "frontend-design@synced": false,
+    "ponytail@ponytail": true
   },
   "extraKnownMarketplaces": {
     "claude-am-mods": {
@@ -181,6 +182,12 @@
       "source": {
         "source": "github",
         "repo": "julianoczkowski/designer-skills"
+      }
+    },
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
       }
     }
   },
