@@ -11,6 +11,7 @@ cost less than many thin ones.
 - Don't re-read files already read in this conversation.
 - Prefer CLI tools (`gh`, `git`, etc.) over MCP tools when both can do the job.
 - Keep answers concise; don't duplicate file contents in summaries.
+- Don't add Co-Authored-By or any Claude attribution to commits or PRs from now on.
 
 ## Workflow
 
