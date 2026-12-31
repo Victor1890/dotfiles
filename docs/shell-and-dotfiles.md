@@ -63,7 +63,7 @@ loads cargo.
 | Module | Responsibility |
 |--------|----------------|
 | `exports.zsh` | shim → bash's `exports.sh` |
-| `path.zsh` | Homebrew + this Mac's `PATH` (pnpm in `~/Library/pnpm`, bun, PHP 8.2, LM Studio, opencode, Antigravity) |
+| `path.zsh` | Homebrew + this Mac's `PATH` (pnpm in `~/Library/pnpm`, bun, PHP 8.2, LM Studio, opencode, Antigravity, Hutch) |
 | `plugins.zsh` | Oh My Zsh (`robbyrussell`) + `git`, `zsh-autosuggestions`, `fast-syntax-highlighting` (keep last); runs `compinit` |
 | `completion.zsh` | completions that need `compinit` first (bun) |
 | `history.zsh` | `hist_ignore_space` + `hist_ignore_all_dups` on top of OMZ's defaults |

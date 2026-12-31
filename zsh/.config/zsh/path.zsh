@@ -30,4 +30,5 @@ export BUN_INSTALL="$HOME/.bun"
 [[ -d "$HOME/.lmstudio/bin" ]] && export PATH="$PATH:$HOME/.lmstudio/bin"                             # LM Studio (lms)
 [[ -d "$HOME/.opencode/bin" ]] && export PATH="$HOME/.opencode/bin:$PATH"                             # opencode
 [[ -d "$HOME/.antigravity-ide/antigravity-ide/bin" ]] && export PATH="$HOME/.antigravity-ide/antigravity-ide/bin:$PATH"  # Antigravity IDE
+[[ -d "$HOME/.hutch/bin" ]] && export PATH="$HOME/.hutch/bin:$PATH"                                   # Hutch
 [[ -r "$HOME/.local/bin/env" ]] && . "$HOME/.local/bin/env"
